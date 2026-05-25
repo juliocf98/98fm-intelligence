@@ -1,0 +1,46 @@
+====================================================
+ 98FM INTELLIGENCE - GUIA DE DOIS COMPUTADORES
+====================================================
+
+OPCAO 1 - RODAR LOCAL E ACESSAR PELO WIFI (Mais facil)
+-------------------------------------------------------
+1. Rode o sistema no computador principal (duplo clique em INSTALAR_E_RODAR.bat)
+2. Descubra o IP local: abra o CMD e digite "ipconfig" > procure "Endereco IPv4"
+   Exemplo: 192.168.1.100
+3. No segundo computador, abra o navegador e acesse:
+   http://192.168.1.100:8501
+4. Os dois computadores acessam ao mesmo tempo pela rede Wi-Fi da radio.
+
+OPCAO 2 - PUBLICAR NA NUVEM GRATIS (Acesso de qualquer lugar)
+--------------------------------------------------------------
+1. Crie conta gratuita em github.com
+2. Crie repositorio "98fm-intelligence" (publico)
+3. Suba os arquivos: app.py e requirements.txt
+4. Acesse share.streamlit.io e conecte sua conta GitHub
+5. Clique em "New app", selecione o repositorio e o arquivo app.py
+6. Clique em Deploy
+
+Resultado: link fixo tipo https://SEU-NOME-98fm-intelligence.streamlit.app
+Qualquer computador ou celular acessa pelo navegador. GRATIS. Para sempre.
+
+====================================================
+ REQUISITOS MINIMOS
+====================================================
+- Windows 7 ou superior
+- Python 3.8 ou superior (gratis em python.org)
+- Conexao com internet
+- Navegador qualquer (Chrome, Edge, Firefox)
+
+====================================================
+ MODULOS DO SISTEMA
+====================================================
+1. Dashboard         - Visao geral da audiencia 98FM
+2. Analise da Grade  - Upload de log + analise de frequencia e desgaste
+3. Mapa de Nostalgia - Geracoes da audiencia e referencias musicais
+4. Monitor de Charts - Spotify Brasil via API gratuita
+5. Fontes de Pesquisa- Suas 15 fontes favoritas com links diretos
+6. Alertas e Regras  - Limites configuráveis de desgaste e concentracao
+
+====================================================
+ 98FM Intelligence v1.0 | Maio 2026 | Presidente Prudente
+====================================================
